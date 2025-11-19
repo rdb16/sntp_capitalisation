@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Transformez votre entreprise avec <span class="highlight">SNTP Capitalisation</span></h1>
+        <p>Cabinet de conseil IT spécialisé en MedTech, Big Data et Facturation Électronique.</p>
+        <a href="#contact" class="cta-button">Discutons de votre projet</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="container">
+        <h2>Qui sommes-nous ?</h2>
+        <p>SNTP Capitalisation est un cabinet de conseil en informatique spécialisé dans les solutions technologiques
+            avancées. Nous accompagnons les entreprises dans leur transformation digitale avec une expertise pointue en
+            technologie médicale, analyse de données massives et systèmes de facturation moderne.</p>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <div class="container">
+        <h2>Nos Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>MedTech</h3>
+                <p>Solutions informatiques pour le secteur de la santé : systèmes d'information hospitaliers, dossiers
+                    médicaux électroniques et dispositifs médicaux connectés.</p>
+            </div>
+            <div class="service-card">
+                <h3>Big Data</h3>
+                <p>Architecture et analyse de données massives : data lakes, pipelines ETL, machine learning et
+                    visualisation pour des insights business stratégiques.</p>
+            </div>
+            <div class="service-card">
+                <h3>Facturation Électronique</h3>
+                <p>Implémentation de systèmes de facturation électronique conformes aux normes internationales :
+                    e-invoicing, EDI et intégration ERP.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contactez-nous</h2>
+        <p>Prêt à accélérer votre transformation digitale ?</p>
+        <form class="contact-form">
+            <input type="email" placeholder="Votre email" required>
+            <button type="submit">Nous contacter</button>
+        </form>
+    </div>
+</section>
+{% endblock %}
